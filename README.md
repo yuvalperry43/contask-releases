@@ -17,18 +17,42 @@ an inbox for catching thoughts, and a board by date, type or card.
 
 </div>
 
+> **Status:** early and moving fast, with frequent releases. Your desks carry over from version to version.
+
+## What it does
+
+Contask is a desk for the things you're working on: lay them out where you can see them, catch new thoughts
+without stopping, and sort them when you're ready.
+
+<p align="center"><img src="assets/catch-and-sort.gif" width="820" alt="Catching a thought in the sidebar, then dragging it onto a card, where it becomes a task"></p>
+
+- **Cards on a desk.** Each card holds its tasks, notes and links. Drag cards where they make sense to you,
+  group them in **frames**, and draw **connections** between them.
+- **Catch, then sort.** Press **N** anywhere to catch a thought into the **inbox**. Later, drag it onto a card
+  and it becomes a task, or let Contask suggest where it fits.
+- **Ideate, then Organise.** Ideate clears the screen so you can pour ideas out, one card per Enter;
+  Organise is where you arrange, frame and sort them.
+- **Board.** The same tasks in columns by when they're due (with *Overdue* and *Done this week*), by type, or by
+  card. Drag between columns to reschedule.
+- **Keyboard first.** Nearly everything has a key; press **?** for the sheet.
+- **Links that read well.** Notion pages, GitHub and GitLab issues, pull and merge requests show as tidy chips on
+  their task.
+
 ## Download
 
 | Platform | Get it | Notes |
 |---|---|---|
 | **macOS** (Apple silicon) | [`.dmg`](https://github.com/yuvalperry43/contask-releases/releases/latest) | Open it and drag Contask to Applications |
 | **Linux** (x86-64) | [`.AppImage`](https://github.com/yuvalperry43/contask-releases/releases/latest) · [`.deb`](https://github.com/yuvalperry43/contask-releases/releases/latest) | AppImage runs anywhere; `.deb` for Debian and Ubuntu |
+| **Android** | The phone app, in Chrome | Pair it from Settings › Desks & devices › *Add a device…* on your computer, then *Add to home screen* |
 | **Windows** | Coming | |
-| **Android** | Coming | |
 | **iPhone** | Coming | |
 
 All files are on the [latest release](https://github.com/yuvalperry43/contask-releases/releases/latest) page,
 with what's new in that version.
+
+**Requirements:** macOS 11 or newer on Apple silicon (M1 or later; Intel Macs aren't supported yet). Linux
+x86-64 with glibc 2.35 or newer, such as Ubuntu 22.04 or Debian 12.
 
 ### First launch on a Mac
 
@@ -69,6 +93,21 @@ starts it the next time it opens. **Settings › Updates** shows what's happenin
   encrypted (AES-256-GCM) with a key that only your devices have. The relay sees ids, sizes and timing, never
   names, notes or any other content.
 - **Works offline.** Every device keeps the whole desk and catches up when it's back online.
+
+## FAQ
+
+**Is it free?** Yes, Contask is free to use.
+
+**Is it open source?** Not yet: this repository holds the releases, and the source is developed privately for
+now.
+
+**Can I get my data out?** Yes. Settings › Backup › *Export…* saves everything as one JSON file, and each desk is
+a plain SQLite file on your computer.
+
+**Does it work offline?** Yes, fully. Every device keeps the whole desk and syncs when it's back online.
+
+**What happens if I lose my phone?** Remove it from Settings › Desks & devices on another device, and the relay
+refuses it from then on. Your desk stays on your other devices.
 
 ## Feedback
 
