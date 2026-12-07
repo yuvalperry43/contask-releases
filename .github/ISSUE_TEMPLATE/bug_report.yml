@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in Contask doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Open a card
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Contask version
+      description: Settings › Updates shows it.
+      placeholder: "0.2.8"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where
+      options:
+        - macOS (desktop app)
+        - Linux (desktop app)
+        - Phone app
+        - In the browser
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+      placeholder: macOS 26.1, Ubuntu 24.04, Android 16…
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots help. Please don't paste the contents of your desks or pairing codes.
