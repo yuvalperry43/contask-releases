@@ -8,7 +8,7 @@ an inbox for catching thoughts, and a board by date, type or card.
 
 [![Latest release](https://img.shields.io/github/v/release/yuvalperry43/contask-releases?label=latest&color=3b82f6)](https://github.com/yuvalperry43/contask-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/yuvalperry43/contask-releases/total?color=10b981)](https://github.com/yuvalperry43/contask-releases/releases)
-![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux-lightgrey)
+![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows%20%7C%20Android%20%7C%20iPhone-lightgrey)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.png">
@@ -44,15 +44,16 @@ without stopping, and sort them when you're ready.
 |---|---|---|
 | **macOS** (Apple silicon) | [`.dmg`](https://github.com/yuvalperry43/contask-releases/releases/latest) | Open it and drag Contask to Applications |
 | **Linux** (x86-64) | [`.AppImage`](https://github.com/yuvalperry43/contask-releases/releases/latest) · [`.deb`](https://github.com/yuvalperry43/contask-releases/releases/latest) | AppImage runs anywhere; `.deb` for Debian and Ubuntu |
-| **Android** | The phone app, in Chrome | Pair it from Settings › Desks & devices › *Add a device…* on your computer, then *Add to home screen* |
-| **Windows** | Coming | |
-| **iPhone** | Coming | |
+| **Windows** (x64) | [`-setup.exe`](https://github.com/yuvalperry43/contask-releases/releases/latest) | Run it; it installs for you only, no administrator needed |
+| **Android** | [contask.online/phone/](https://contask.online/phone/) in Chrome | Pair it from Settings › Desks & devices › *Add a device…* on your computer, then Chrome's menu › *Install app* |
+| **iPhone** | [contask.online/phone/](https://contask.online/phone/) in Safari | Pair it the same way, then Share › *Add to Home Screen* |
 
 All files are on the [latest release](https://github.com/yuvalperry43/contask-releases/releases/latest) page,
 with what's new in that version.
 
 **Requirements:** macOS 11 or newer on Apple silicon (M1 or later; Intel Macs aren't supported yet). Linux
-x86-64 with glibc 2.35 or newer, such as Ubuntu 22.04 or Debian 12.
+x86-64 with glibc 2.35 or newer, such as Ubuntu 22.04 or Debian 12. Windows 10 or 11, 64-bit. Phones: a
+recent Chrome on Android or Safari on iPhone.
 
 ### First launch on a Mac
 
@@ -62,6 +63,11 @@ Applications › **Open** › **Open**. Or, in Terminal:
 ```sh
 xattr -dr com.apple.quarantine /Applications/Contask.app
 ```
+
+### First launch on Windows
+
+Contask isn't signed by Microsoft yet, so Windows SmartScreen may say it doesn't recognise the installer. Click
+**More info** › **Run anyway**.
 
 ### Linux
 
@@ -74,7 +80,7 @@ sudo apt install ./Contask_*_amd64.deb
 ## Updates
 
 Contask updates itself. A little after it opens it checks this page for a new version, downloads it quietly and
-starts it the next time it opens. **Settings › Updates** shows what's happening, checks by hand, or turns it off.
+starts it the next time it opens (on Windows, when you click **Restart**). **Settings › Updates** shows what's happening, checks by hand, or turns it off.
 
 ## Your desks, your devices
 
@@ -86,8 +92,8 @@ starts it the next time it opens. **Settings › Updates** shows what's happenin
 </table>
 
 - **Local first.** Each desk is a file on your computer: `~/Library/Application Support/Contask` on a Mac,
-  `~/.local/share/contask` on Linux. Daily backups are kept for 14 days; Settings › Backup exports everything as
-  JSON.
+  `~/.local/share/contask` on Linux, `%APPDATA%\Contask` on Windows. Daily backups are kept for 14 days; Settings › Backup
+  exports everything as JSON. A phone keeps its desk in the browser's storage, and can save a backup too.
 - **No account.** Pair another computer or a phone with a one-time code from Settings › Desks & devices.
 - **End-to-end encrypted sync.** Devices sync through a small relay that only holds sealed data: each field is
   encrypted (AES-256-GCM) with a key that only your devices have. The relay sees ids, sizes and timing, never
